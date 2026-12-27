@@ -1,9 +1,24 @@
 ## Hi there 👋
 
-Location: Longmont, Colorado, USA
+I'm a product manager in life science and clinical diagnostics software, based in Longmont, Colorado. I've spent 8 years in software product roles, most recently as Global Product Owner for flow cytometry software. Before that I supported labs as an application specialist, and I did my PhD in molecular hematology, so I know the workflows from the user's side too.
 
-My Favorite Fluorophore: PC7
+I'm on a planned sabbatical focused on applied AI. I direct AI agents to build tools for problems I know well. I set the requirements, make the product decisions and check the results, and the agents write the code.
 
-Previous Coding Experience: just enough to break things
+## What I'm building
 
-I started this for a course in R-based data analysis without 3rd party software, it now reaches into way too many aspects of my life.
+**[cytometry_workflow](https://github.com/NicoleFlow/cytometry_workflow)** is an app that takes flow cytometry files to gated populations in six steps, without code. Adjusting scales and compensation is the part of the analysis that costs me the most effort, so the app suggests the scales and lets you correct them by dragging handles on the plots.
+
+- It started from 13 R scripts that show how the work is done today, followed by wireframes and then the app.
+- The [README](https://github.com/NicoleFlow/cytometry_workflow#how-this-was-built) says which decisions were mine, which the AI made, and an example of a mistake I caught.
+- The [test cases](https://github.com/NicoleFlow/cytometry_workflow/blob/main/tests/TEST_CASES.md) cover every workflow step.
+- It's in progress, and for research and learning only. So far it has been developed on four B-cell tubes with one marker panel.
+
+## Product work
+
+**[nicoleweit.com](https://nicoleweit.com)** has four case studies: researching how clinical labs work, building a SaaS roadmap, prototyping a clinical platform, and running an acquired software business.
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/nicole-weit)
+
+My favorite fluorophore is still PC7.
