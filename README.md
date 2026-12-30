@@ -13,6 +13,15 @@ I'm on a planned sabbatical focused on applied AI. I direct AI agents to build t
 - The [test cases](https://github.com/NicoleFlow/cytometry_workflow/blob/main/tests/TEST_CASES.md) cover every workflow step.
 - It's in progress, and for research and learning only. So far it has been developed on four B-cell tubes with one marker panel.
 
+**[SaaS financial model](https://nicoleweit.com/saas-financial-model/)** is a five-year forecast for a subscription software business, with scenarios and editable assumptions. In a previous role, a business case like this took me over a week in Excel. This time I set the requirements and assumptions, AI wrote the calculations, and I had a working model in half a day.
+
+- It tracks when each contract runs out and whether customers renew for one, two or three years, which was slow to build and maintain by hand.
+- The calculation exists twice, in JavaScript and in R, and the two match.
+- There's also a [simple version](https://nicoleweit.com/saas-financial-model/simple/) on one page.
+- All data is synthetic.
+
+**[Pricing case study](https://nicoleweit.com/pricing-case-study/)** shows how I would design three pricing tiers for three customer segments, with the features each segment needs bundled into its own tier. It goes from segments and value to price structure, price points and presentation, and ends with what I would test before a launch. The product, features and prices are made up for illustration.
+
 ## Product work
 
 **[nicoleweit.com](https://nicoleweit.com)** has four case studies: researching how clinical labs work, building a SaaS roadmap, prototyping a clinical platform, and running an acquired software business.
