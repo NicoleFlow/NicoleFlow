@@ -18,6 +18,7 @@ I'm on a planned sabbatical focused on applied AI. I direct AI agents to build t
 - It tracks when each contract runs out and whether customers renew for one, two or three years, which was slow to build and maintain by hand.
 - The calculation exists twice, in JavaScript and in R, and the two match.
 - There's also a [simple version](https://nicoleweit.com/saas-financial-model/simple/) on one page.
+- The [repository](https://github.com/NicoleFlow/saas-financial-model) has the code, the R script and a tutorial for people who are new to R.
 - All data is synthetic.
 
 **[Pricing case study](https://nicoleweit.com/pricing-case-study/)** shows how I would design three pricing tiers for three customer segments, with the features each segment needs bundled into its own tier. It goes from segments and value to price structure, price points and presentation, and ends with what I would test before a launch. The product, features and prices are made up for illustration.
